@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "semantic-clipper"
+version = "1.0.0"
+description = "Semantic Video Clipper — przerabia MP4 na frame-accurate klipy 9:16 pod VS Battle edity (Shot Detection + Gemini + FFmpeg)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "google-genai>=1.14.0",
+  "pydantic>=2.9.0",
+  "scenedetect[opencv]>=0.6.4",
+  "opencv-python-headless>=4.10.0.84",
+  "numpy>=1.24.0",
+]
+
+[project.scripts]
+semantic-clipper = "src.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

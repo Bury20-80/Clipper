@@ -1,0 +1,8 @@
+{
+  "name": "Semantic Video Clipper",
+  "description": "Wizualny pipeline do semantycznego cięcia wideo (Shot Detection + VLM + Frame-Accurate FFmpeg) z pełnym repozytorium CLI w Pythonie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
