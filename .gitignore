@@ -11,5 +11,19 @@ __pycache__/
 .venv/
 .aistudio/
 output_clips/
+output_clips_*/
+output_enhanced/
 test_out/
 *.mp4
+
+# Local test run artifacts
+tests/out/
+tests/.fferr
+tests/.ffout
+
+# Third-party binary tool redistributables (large, downloadable)
+tools/realesrgan/
+
+# Local scratch files
+*.tmp
+*.scratch
